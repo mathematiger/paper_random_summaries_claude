@@ -21,6 +21,10 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 
 - [Beyond Calibration: Estimating the Grouping Loss of Modern Neural Networks](machine-learning/calibration/2023-perez-lebel-grouping-loss.md) — Perez-Lebel et al., 2023 · added 2026-11-07
 
+### machine-learning / uncertainty-estimation
+
+- [A General Framework for Uncertainty Estimation in Deep Learning](machine-learning/uncertainty-estimation/2020-loquercio-uncertainty-framework.md) — Loquercio et al., 2020 · added 2026-11-30
+
 ### power-grids / power-flow
 
 - [Superposition theorem for flexible grids](power-grids/power-flow/2023-marot-superposition-theorem.md) — Marot et al., 2023 · added 2026-10-28
