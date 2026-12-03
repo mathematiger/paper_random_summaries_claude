@@ -40,4 +40,8 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 ### statistics / conformal-prediction
 
 - [Theoretical Foundations of Conformal Prediction](statistics/conformal-prediction/2024-angelopoulos-conformal-foundations.md) — Angelopoulos et al., 2024 · added 2026-10-27
+
+### statistics / prediction-powered-inference
+
+- [Prediction-Powered Inference](statistics/prediction-powered-inference/2023-angelopoulos-prediction-powered-inference.md) — Angelopoulos et al., 2023 · added 2026-12-03
 <!-- INDEX:END -->
