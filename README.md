@@ -43,5 +43,6 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 
 ### statistics / prediction-powered-inference
 
+- [PPI++: Efficient Prediction-Powered Inference](statistics/prediction-powered-inference/2023-angelopoulos-ppi-plus-plus.md) — Angelopoulos et al., 2023 · added 2026-12-03
 - [Prediction-Powered Inference](statistics/prediction-powered-inference/2023-angelopoulos-prediction-powered-inference.md) — Angelopoulos et al., 2023 · added 2026-12-03
 <!-- INDEX:END -->
