@@ -20,6 +20,7 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 ### machine-learning / calibration
 
 - [Beyond Calibration: Estimating the Grouping Loss of Modern Neural Networks](machine-learning/calibration/2023-perez-lebel-grouping-loss.md) — Perez-Lebel et al., 2023 · added 2026-11-07
+- [On the Usefulness of the Fit-on-the-Test View on Evaluating Calibration of Classifiers](machine-learning/calibration/2025-kangsepp-fit-on-the-test.md) — Kängsepp et al., 2025 · added 2026-12-06
 
 ### machine-learning / uncertainty-estimation
 
