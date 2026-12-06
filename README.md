@@ -34,6 +34,10 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 
 - [EnliteAI FLEX RL demo: RL agent with GNN, bus-wise critic and AC-checked MCTS for MV grid control (Enlit Europe 2026, no paper yet)](power-grids/rl-grid-control/2026-greilhuber-enliteai-flex-rl-demo.md) — Greilhuber (enliteAI), 2026 · added 2026-11-06
 
+### software-engineering / ai-assisted-development
+
+- [Rethinking Software Engineering for Agentic AI Systems](software-engineering/ai-assisted-development/2026-alenezi-agentic-se.md) — Alenezi, 2026 · added 2026-12-06
+
 ### statistics / causal-inference
 
 - [Double/Debiased Machine Learning for Treatment and Structural Parameters](statistics/causal-inference/2018-chernozhukov-double-ml.md) — Chernozhukov et al., 2018 · added 2026-12-03
