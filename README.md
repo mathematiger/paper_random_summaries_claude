@@ -27,6 +27,7 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 
 - [A General Framework for Uncertainty Estimation in Deep Learning](machine-learning/uncertainty-estimation/2020-loquercio-uncertainty-framework.md) — Loquercio et al., 2020 · added 2026-11-30
 - [EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference](machine-learning/uncertainty-estimation/2026-braun-epicl.md) — Braun et al., 2026 · added 2026-12-05
+- [Evaluating Epistemic Uncertainty: Beyond OOD Detection and Active Learning](machine-learning/uncertainty-estimation/2026-paplham-evaluating-epistemic.md) — Paplhám et al., 2026 · added 2026-12-16
 
 ### power-grids / power-flow
 
