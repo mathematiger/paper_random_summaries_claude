@@ -49,6 +49,7 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 ### statistics / conformal-prediction
 
 - [Theoretical Foundations of Conformal Prediction](statistics/conformal-prediction/2024-angelopoulos-conformal-foundations.md) — Angelopoulos et al., 2024 · added 2026-10-27
+- [CoCoNet: Convex Conformal Network for Multi-Dimensional Uncertainty Regions](statistics/conformal-prediction/2026-moradi-coconet.md) — Moradi et al., 2026 · added 2026-12-19
 
 ### statistics / prediction-powered-inference
 
