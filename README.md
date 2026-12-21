@@ -17,6 +17,10 @@ Structured summaries of papers I read, filed by Claude via the `/paper-ablegen` 
 
 - [A Fix for Softmax and Cross-Entropy](deep-learning/numerical-stability/2026-barron-softmax-fix.md) — Barron et al., 2026 · added 2026-10-26
 
+### deep-learning / parameter-symmetries
+
+- [The Symmetries of Three-Layer ReLU Networks](deep-learning/parameter-symmetries/2026-gegenfurtner-three-layer-symmetries.md) — Gegenfurtner et al., 2026 · added 2026-12-22 · **seminar paper (Master's)**
+
 ### machine-learning / calibration
 
 - [When Does Optimizing a Proper Loss Yield Calibration?](machine-learning/calibration/2023-blasiok-proper-loss-calibration.md) — Błasiok et al., 2023 · added 2026-12-18
