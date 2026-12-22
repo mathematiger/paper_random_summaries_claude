@@ -17,6 +17,25 @@ tags: ["<tag>", "<tag>"]
 - [<Title> — <Authors> (<year>), <venue>](<link>) — <one line: how it relates (predecessor, baseline, competitor, counterpoint, tooling)>
 - <2–4 entries in total>
 
+**At a glance**
+
+| | |
+|---|---|
+| **Datasets** | <every dataset / benchmark / environment used, with size or number of tasks; mark synthetic ones. "None (theory paper)" if there are no experiments> |
+| **Metrics** | <every reported metric with direction, e.g. accuracy ↑, ECE ↓, optimality gap ↓> |
+| **Paper's method** | **➤ <name>** — <method family, as specific as possible: for GNNs MPNN (GCN, GIN, ...), attention GNN (GAT, graph transformer), spectral GNN, ...; otherwise e.g. post-hoc calibration map, split conformal, MCTS + learned model> |
+| **Compared with** | <each baseline with its family in parentheses, e.g. GAT (attention GNN), temperature scaling (post-hoc)> |
+| **Main result** | **➤** <one sentence: the paper method's headline number against the strongest baseline, on which dataset and metric; for theory papers the main theorem in plain words> |
+
+**Key results** (<Table/Figure number in the paper; mean ± std over how many seeds, if stated>)
+
+| Method | Family | <Dataset 1: metric ↑/↓> | <Dataset 2: metric ↑/↓> |
+|---|---|---|---|
+| **➤ <paper's method>** | <family> | <value> | <value> |
+| <strongest baseline> | <family> | <value> | <value> |
+
+<Rules for the table: at most 6 rows and 4 result columns, only the comparisons that carry the paper's claim. ➤ marks the paper's own method (one row per variant); the best value in each column is bold, even if it belongs to a baseline. Copy numbers from the paper, never estimate them from a plot without writing "≈"; write "n/r" if not reported. No experiments: replace the table by the line "No experiments.">
+
 **Why this matters** — <Introduction: 3–5 sentences. What design question or gap the paper addresses, why it is the reference for it, and what a reader should take away.>
 
 **Core ideas**
@@ -45,3 +64,10 @@ tags: ["<tag>", "<tag>"]
 3. <...>
 
 </details>
+
+<!-- INDEX ENTRY: goes into README.md, not into the review file. Used for new papers only; older index lines stay as they are.
+- [<Title>](<path>) — <First author> et al., <year> · added <YYYY-MM-DD>
+  - **Data:** <datasets> · **Metrics:** <metrics with ↑/↓>
+  - **Methods:** **➤ <paper's method> (<family>)** vs. <main baselines with family>
+  - **Result:** ➤ <headline number against the strongest baseline; or main theorem in a few words>
+-->
